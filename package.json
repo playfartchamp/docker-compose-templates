@@ -1,0 +1,8 @@
+{
+  "name": "docker-compose-templates",
+  "version": "1.0.0",
+  "description": "Production ready Docker Compose configurations",
+  "keywords": ["docker", "docker-compose", "templates"],
+  "author": "playfartchamp",
+  "license": "Apache-2.0"
+}
